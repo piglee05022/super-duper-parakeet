@@ -162,7 +162,7 @@ opentelemetry-instrumentation-aiohttp-client==0.51b0
     # via fastapi-app (pyproject.toml)
 opentelemetry-instrumentation-asgi==0.51b0
     # via opentelemetry-instrumentation-fastapi
-opentelemetry-instrumentation-dbapi==0.51b0
+opentelemetry-instrumentation-dbapi==0.59b0
     # via opentelemetry-instrumentation-psycopg2
 opentelemetry-instrumentation-django==0.51b0
     # via azure-monitor-opentelemetry
